@@ -1,6 +1,6 @@
-Welcome to the Gigabot-4.2.x wiki.
+_**This repository has been archived**_.
 
-This repository has been archived. For future reference, the email chain below describes the branches remaining in the repository and their dispositions (except that no branches were actually deleted - they are kept here for reference).
+For future reference, the email chain below describes the branches remaining in the repository and their dispositions (except that no branches were actually deleted - they are kept here for reference).
 
 Previously merged with master; archived and deletable:
 * 4.2.0-stable
